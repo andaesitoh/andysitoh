@@ -16,7 +16,7 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Master/PhD of Psychology (Clinical Neuropsychology) Candidate
+role: Master/PhD of Psychology (Clinical Neuropsychology) 
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -29,7 +29,7 @@ bio: My primary interest lies in optimising clinical interpretations and decisio
 # Interests to show in About widget
 interests:
   - Neuropsychology
-  - Neurodevelopment
+  - Clinical Practice
   - Machine Learning
 
 # Education to show in About widget
@@ -53,8 +53,8 @@ skills:
       - name: R
         description: ''
         percent: 80
-        icon: rstudio-plain
-        icon_pack: devicon
+        icon: r-project
+        icon_pack: fab
       - name: Data Science
         description: ''
         percent: 70
@@ -69,20 +69,15 @@ skills:
     color: '#eeac02'
     color_border: '#f0bf23'
     items:
-      - name: Hiking
+      - name: Salsa Dancing
         description: ''
-        percent: 60
-        icon: person-hiking
+        percent: 100
+        icon: music
         icon_pack: fas
       - name: Cats
         description: ''
-        percent: 100
-        icon: cat
-        icon_pack: fas
-      - name: Photography
-        description: ''
         percent: 80
-        icon: camera-retro
+        icon: cat
         icon_pack: fas
 
 # Social/Academic Networking
@@ -93,21 +88,15 @@ social:
   - icon: envelope
     icon_pack: fas
     link: '/#contact'
-  - icon: twitter
-    icon_pack: fab
-    link: https://twitter.com/GeorgeCushen
-    label: Follow me on Twitter
-    display:
-      header: true
-  - icon: graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack
+  - icon: graduation-cap
     icon_pack: fas
-    link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
+    link: https://scholar.google.com.au/citations?user=DZE8HfYAAAAJ&hl=en
   - icon: github
     icon_pack: fab
-    link: https://github.com/gcushen
+    link: https://github.com/andaesitoh/
   - icon: linkedin
     icon_pack: fab
-    link: https://www.linkedin.com/
+    link: https://www.linkedin.com/in/andysitoh/
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
@@ -119,5 +108,5 @@ social:
 highlight_name: true
 ---
 
-I am an aspiring academic and researcher with a keen interest in neuropsychology, data analysis, and clinical research. My skills involves visualising and interpreting complex datasets using programming languages including R and Python. I am also experienced in neuropsychological assessments, combining analytical and clinical expertise to inform clinical judgement.
+I am a clinical neuropsychologist trainee with research interests spanning neuropsychological assessment, machine learning, and clinical decision-making. I hope to bridge rigorous data analysis with hands-on clinical assessment, aiming to strengthen the evidence base behind neuropsychological interpretation and improve outcomes in clinical practice.
 {style="text-align: justify;"}
