@@ -39,7 +39,7 @@ sections:
           date_start: '2025-08-01'
           date_end: ''
           description: |2-
-              Co-authoring a scoping review synthesising evidence on the role of psychologists in public hoospital settings, with implications for workforce planning and service design.
+              Co-authoring a scoping review synthesising evidence on the role of psychologists in public hospital settings, with implications for workforce planning and service design.
         - title: Research Assistant, Cognition Laboratory
           company: Florey Institute of Neuroscience and Mental Health
           company_url: 'https://florey.edu.au'
